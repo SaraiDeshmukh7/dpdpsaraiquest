@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DPDP Compliance Initiative — Sarai Deshmukh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#152c47;
+    --navy-2:#1b3a5c;
+    --teal:#2e6b62;
+    --teal-light:#e4efec;
+    --amber:#c9932f;
+    --cream:#faf8f4;
+    --ink:#1c2027;
+    --muted:#5c6570;
+    --line:#e6e3da;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; background:var(--cream); color:var(--ink);
+    font-family:'Inter', -apple-system, sans-serif; line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Fraunces', Georgia, serif; margin:0; color:var(--navy);}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+  section{padding:120px 0;}
+  @media (max-width:720px){ section{padding:72px 0;} .wrap{padding:0 22px;} }
+
+  /* Nav */
+  nav{
+    position:sticky; top:0; z-index:50; background:rgba(250,248,244,0.92);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+  }
+  .navwrap{
+    max-width:1180px; margin:0 auto; padding:20px 32px;
+    display:flex; align-items:center; justify-content:space-between; gap:24px;
+  }
+  .logo{font-family:'Fraunces', serif; font-size:22px; font-weight:600; color:var(--navy);}
+  .navlinks{display:flex; align-items:center; gap:32px; font-size:15px; color:var(--muted);}
+  .navlinks a:hover{color:var(--navy);}
+  .navcta{
+    background:var(--teal); color:#fff !important; padding:10px 20px; border-radius:8px;
+    font-weight:600; font-size:14px;
+  }
+  @media (max-width:720px){ .navlinks{display:none;} }
+
+  /* Hero */
+  .hero{padding:88px 0 96px;}
+  .emoji-row{font-size:26px; letter-spacing:14px; margin-bottom:28px;}
+  .brandline{
+    display:flex; align-items:center; gap:12px; margin-bottom:22px;
+    font-size:15px; color:var(--teal); font-weight:600;
+  }
+  .brandline .dot{width:6px; height:6px; border-radius:50%; background:var(--amber); display:inline-block;}
+  h1.headline{font-size:64px; font-weight:500; line-height:1.12; max-width:850px; letter-spacing:-0.5px;}
+  h1.headline em{font-style:italic; color:var(--teal);}
+  .sub{font-size:20px; color:var(--muted); max-width:620px; margin-top:24px; line-height:1.6;}
+  .herobtns{display:flex; gap:16px; margin-top:36px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px; padding:14px 26px; border-radius:9px;
+    font-weight:600; font-size:15px; transition:transform .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:var(--navy); color:#fff;}
+  .btn-secondary{background:#fff; color:var(--navy); border:1px solid var(--line);}
+  .stats{
+    display:grid; grid-template-columns:repeat(4, 1fr); gap:0; margin-top:64px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .stat{padding:28px 24px 28px 0; border-right:1px solid var(--line);}
+  .stat:last-child{border-right:none;}
+  .stat .k{font-size:14px; color:var(--muted); margin-bottom:6px;}
+  .stat .v{font-size:22px; font-weight:600; color:var(--navy); font-family:'Fraunces', serif;}
+  @media (max-width:820px){ .stats{grid-template-columns:1fr 1fr;} .stat{border-right:none; border-bottom:1px solid var(--line); padding:20px 0;} h1.headline{font-size:42px;} }
+
+  /* Section headers */
+  .eyebrow{font-size:14px; color:var(--teal); font-weight:600; margin-bottom:14px;}
+  h2.sh{font-size:42px; font-weight:500; max-width:640px; line-height:1.2;}
+  .lede{font-size:18px; color:var(--muted); max-width:640px; margin-top:18px;}
+
+  /* Problem section */
+  .problem{background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .problem-body{display:grid; grid-template-columns:1.1fr 0.9fr; gap:64px; margin-top:48px; align-items:start;}
+  .problem-body p{font-size:17px; color:var(--ink); margin:0 0 20px;}
+  blockquote{
+    margin:0; padding:28px 32px; background:var(--teal-light); border-radius:14px;
+    font-family:'Fraunces', serif; font-size:22px; font-style:italic; color:var(--navy); line-height:1.5;
+  }
+  .statcards{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
+  .statcard{background:var(--cream); border:1px solid var(--line); border-radius:14px; padding:26px;}
+  .statcard .n{font-family:'Fraunces', serif; font-size:36px; font-weight:600; color:var(--navy);}
+  .statcard .l{font-size:14px; color:var(--muted); margin-top:6px;}
+  @media (max-width:820px){ .problem-body{grid-template-columns:1fr;} }
+
+  /* Card grid sections */
+  .cardgrid{display:grid; grid-template-columns:repeat(3, 1fr); gap:24px; margin-top:56px;}
+  .card{background:#fff; border:1px solid var(--line); border-radius:16px; padding:32px;}
+  .card .ico{font-size:30px; margin-bottom:18px; display:block;}
+  .card h3{font-size:19px; font-weight:600; color:var(--navy); margin-bottom:10px; font-family:'Inter',sans-serif;}
+  .card p{font-size:15px; color:var(--muted); margin:0; line-height:1.6;}
+  @media (max-width:900px){ .cardgrid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:600px){ .cardgrid{grid-template-columns:1fr;} }
+
+  .twocol{display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:56px;}
+  @media (max-width:720px){ .twocol{grid-template-columns:1fr;} }
+
+  .rollout{background:var(--navy); color:#f2f1ea;}
+  .rollout .eyebrow{color:#8fb6ac;}
+  .rollout h2.sh{color:#fff;}
+  .rollout .lede{color:#c7d0d6;}
+  .rollout .card{background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.16);}
+  .rollout .card h3{color:#fff;}
+  .rollout .card p{color:#c7d0d6;}
+
+  .founder-card{
+    display:flex; gap:24px; align-items:flex-start; background:#fff; border:1px solid var(--line);
+    border-radius:16px; padding:36px; margin-top:48px;
+  }
+  .avatar{
+    width:64px; height:64px; border-radius:50%; background:var(--teal-light); display:flex;
+    align-items:center; justify-content:center; font-size:28px; flex:none;
+  }
+  .founder-card h3{font-size:20px; margin-bottom:4px;}
+  .founder-card .role{font-size:14px; color:var(--teal); font-weight:600; margin-bottom:12px;}
+  .founder-card p{color:var(--muted); font-size:15px; margin:0; max-width:560px;}
+
+  .finalcta{
+    background:var(--teal-light); border-radius:24px; padding:72px 56px; text-align:center;
+    margin:0 32px;
+  }
+  .finalcta h2.sh{margin:0 auto; max-width:600px;}
+  .finalcta .lede{margin:18px auto 0; max-width:520px;}
+  .finalcta .herobtns{justify-content:center; margin-top:32px;}
+  @media (max-width:720px){ .finalcta{padding:48px 24px; margin:0 12px;} }
+
+  footer{padding:56px 0 40px; text-align:center; color:var(--muted); font-size:14px;}
+  footer .tag{margin-top:6px; font-size:13px; color:#9aa3a8;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="navwrap">
+    <a class="logo" href="https://www.sarai.quest/">Sarai.</a>
+    <div class="navlinks">
+      <a href="https://www.sarai.quest/s-projects-side-by-side">Projects</a>
+      <a href="#how">How It Works</a>
+      <a href="#impact">Impact</a>
+      <a href="#involved">Get Involved</a>
+    </div>
+    <a class="navcta" href="mailto:thesaraideshmukh@gmail.com">Get in Touch</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="emoji-row">🔒 📋 🏥</div>
+    <div class="brandline"><span class="dot"></span>Healthcare · Data Privacy · Policy</div>
+    <h1 class="headline">Making patient consent <em>real</em>, not just paperwork.</h1>
+    <p class="sub">Bringing Amravati's hospitals into compliance with India's Digital Personal Data Protection Act — starting with how patient photos, videos, and testimonials are consented to, archived, and withdrawn.</p>
+    <div class="herobtns">
+      <a class="btn btn-primary" href="#how">See how it works →</a>
+      <a class="btn btn-secondary" href="mailto:thesaraideshmukh@gmail.com">Is your hospital ready?</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="k">Hospitals live</div><div class="v">1 of many</div></div>
+      <div class="stat"><div class="k">Region</div><div class="v">Amravati, MH</div></div>
+      <div class="stat"><div class="k">Compliance deadline</div><div class="v">13 May 2027</div></div>
+      <div class="stat"><div class="k">Started</div><div class="v">2026</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="problem">
+  <div class="wrap">
+    <div class="eyebrow">The Problem</div>
+    <h2 class="sh">Consent that wouldn't hold up if anyone asked.</h2>
+    <div class="problem-body">
+      <div>
+        <p>Most hospitals collect patient photos and stories for marketing with nothing more than a line buried in an admission form. It isn't specific, it isn't informed, and if a patient ever wants their photo taken down, there's usually no real process — it depends on who happens to answer the phone.</p>
+        <p>India's Digital Personal Data Protection Act, 2023 changes what's acceptable here, and its full obligations become enforceable on 13 May 2027. I built and deployed a working alternative at Deshmukh Eye Hospital first, and I'm now working to bring the same system to every hospital in Amravati before that deadline arrives.</p>
+        <blockquote>"If a hospital can't prove what a patient actually agreed to, it isn't consent — it's a signature."</blockquote>
+      </div>
+      <div class="statcards">
+        <div class="statcard"><div class="n">3</div><div class="l">Hospital sites covered in the first rollout</div></div>
+        <div class="statcard"><div class="n">10+</div><div class="l">Platforms a patient can consent to, individually</div></div>
+        <div class="statcard"><div class="n">3 days</div><div class="l">Guaranteed turnaround on a withdrawal request</div></div>
+        <div class="statcard"><div class="n">2027</div><div class="l">Year full DPDP enforcement begins</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="eyebrow">How It Works</div>
+    <h2 class="sh">One system, from signature to searchable record.</h2>
+    <p class="lede">A digital consent form feeds directly into an automated archive — no paper, no manual filing, and no ambiguity about what a patient agreed to.</p>
+    <div class="cardgrid">
+      <div class="card"><span class="ico">📝</span><h3>Specific, itemized consent</h3><p>Patients choose exactly what they allow — photo, video, or testimonial — not a blanket clause.</p></div>
+      <div class="card"><span class="ico">🌐</span><h3>Bilingual by design</h3><p>The consent form runs in English and Marathi, so agreement is genuinely informed.</p></div>
+      <div class="card"><span class="ico">🗂️</span><h3>Auto-archived on signature</h3><p>Every signed consent is filed instantly by patient name, MRD number, and date — no manual filing.</p></div>
+      <div class="card"><span class="ico">🔍</span><h3>Instantly searchable</h3><p>Any record is retrieved in seconds, replacing a drawer of paper nobody can search.</p></div>
+      <div class="card"><span class="ico">↩️</span><h3>One-click withdrawal</h3><p>A named Data Protection Officer can revoke and take down content within 3 working days.</p></div>
+      <div class="card"><span class="ico">📋</span><h3>Backed by a real SOP</h3><p>A written standard operating procedure governs exactly how staff are allowed to use patient content.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="impact" style="background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="eyebrow">Built for Every Hospital</div>
+    <h2 class="sh">Not just compliant — actually adoptable.</h2>
+    <p class="lede">A privacy system only works if the hospital running it can actually keep it running. This one is designed to survive contact with a small clinic's reality.</p>
+    <div class="twocol">
+      <div class="card"><span class="ico">💸</span><h3>Near-zero added cost</h3><p>Runs on tools most clinics already have — no new software licenses or dedicated infrastructure required.</p></div>
+      <div class="card"><span class="ico">🧑‍⚕️</span><h3>No developer required</h3><p>Built so hospital staff — not engineers — can operate it day to day, from signing a patient to actioning a withdrawal.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="rollout">
+  <div class="wrap">
+    <div class="eyebrow">The Rollout</div>
+    <h2 class="sh">From one hospital to an entire district.</h2>
+    <p class="lede">The system is live and running. The next phase is bringing it to every hospital in Amravati, one conversation at a time.</p>
+    <div class="cardgrid">
+      <div class="card"><span class="ico">🏥</span><h3>Deshmukh Eye Hospital</h3><p>The pilot and proof of concept — live in production across all 3 sites since 2026.</p></div>
+      <div class="card"><span class="ico">📣</span><h3>Reaching out</h3><p>Now starting conversations with other private hospitals and clinics across Amravati.</p></div>
+      <div class="card"><span class="ico">🎯</span><h3>The goal</h3><p>Every hospital in Amravati DPDP-compliant well ahead of the 13 May 2027 deadline.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="involved">
+  <div class="wrap">
+    <div class="eyebrow">Behind the Project</div>
+    <h2 class="sh">A student-led initiative, built to actually be used.</h2>
+    <div class="founder-card">
+      <div class="avatar">👩‍💻</div>
+      <div>
+        <h3>Sarai Deshmukh</h3>
+        <div class="role">Founder & Lead</div>
+        <p>Connected to Deshmukh Eye Hospital, where this system was designed, built, and deployed end-to-end — the SOP, the consent design, and the backend that files and retrieves every record automatically.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="finalcta">
+    <div class="eyebrow" style="text-align:center;">Get Involved</div>
+    <h2 class="sh">Run a hospital or clinic in Amravati?</h2>
+    <p class="lede">If you're a hospital administrator, doctor, or clinic owner and want to see how this could work for your practice, let's talk.</p>
+    <div class="herobtns">
+      <a class="btn btn-primary" href="mailto:thesaraideshmukh@gmail.com">✉️ Get in Touch</a>
+      <a class="btn btn-secondary" href="https://www.sarai.quest/s-projects-side-by-side">🗂️ More Projects</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 Sarai Deshmukh · <a href="https://www.sarai.quest/" style="color:var(--navy); font-weight:600;">sarai.quest</a></div>
+  <div class="tag">DPDP Compliance Initiative · Patient Privacy, Operationalized</div>
+</footer>
+
+</body>
+</html>

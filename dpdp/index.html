@@ -8,15 +8,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=1">
+<link rel="stylesheet" href="../style.css?v=2">
 </head>
-<body>
+<body data-content="dpdp">
 <header>
  <div class="wrap top"><a href="../">← Coding projects</a><a href="https://www.sarai.quest/">← sarai.quest</a></div>
  <div class="band"><div class="card">
   <p class="eyebrow">Healthcare · Data privacy · Policy</p>
   <h1>Making patient consent real, not just paperwork.</h1>
-  <p>Bringing Amravati’s hospitals into compliance with India’s Digital Personal Data Protection Act — starting with how patient photos, videos, and testimonials are consented to, archived, and withdrawn.</p>
+  <p>Bringing hospitals into compliance with India’s Digital Personal Data Protection Act — starting with how patient photos, videos, and testimonials are consented to, archived, and withdrawn.</p>
   <div class="count"><b id="count">4</b><span>hospitals live so far</span></div>
   <a class="pill" href="#how">See how it works</a>
  </div></div>
@@ -24,60 +24,48 @@
 <main class="wrap">
 <section>
  <h2>Consent that wouldn’t hold up if anyone asked.</h2>
- <p>Most hospitals collect patient photos and stories for marketing with nothing more than a line buried in an admission form. It isn’t specific, it isn’t informed, and if a patient ever wants their photo taken down, there’s usually no real process — it depends on who happens to answer the phone.</p>
- <p>India’s Digital Personal Data Protection Act, 2023 changes what’s acceptable here, and its full obligations become enforceable on 13 May 2027. I built and deployed a working alternative at Deshmukh Eye Hospital first, and I’m now working to bring the same system to every hospital in Amravati before that deadline arrives.</p>
+ <p>A lot of hospitals collect patient photos and stories for marketing through a simple line buried in an admission form. Patients aren’t really told what they’re agreeing to, and if they later want anything taken down, there’s rarely a clear process. It often just depends on who picks up the phone.</p>
+ <p>India’s Digital Personal Data Protection Act, 2023 changes what’s acceptable here, and non-compliance can attract financial penalties of up to ₹250 crore. Want to avoid this? Read on.</p>
 </section>
 <section id="how">
  <h2>One system, from signature to searchable record.</h2>
  <p>A digital consent form feeds directly into an automated archive — no paper, no manual filing, and no ambiguity about what a patient agreed to.</p>
- <div class="blocks">
-  <article><h3>Itemized consent</h3><p>Patients choose exactly what they allow — photo, video, or testimonial — not a blanket clause.</p></article>
-  <article><h3>Bilingual</h3><p>The consent form runs in English and Marathi, so agreement is genuinely informed.</p></article>
-  <article><h3>Auto-archived</h3><p>Every signed consent is filed instantly by patient name, MRD number, and date — no manual filing.</p></article>
-  <article><h3>Searchable</h3><p>Any record is retrieved in seconds, replacing a drawer of paper nobody can search.</p></article>
-  <article><h3>Withdrawal</h3><p>A named Data Protection Officer can revoke and take down content within 3 working days.</p></article>
-  <article><h3>A real SOP</h3><p>A written standard operating procedure governs exactly how staff are allowed to use patient content.</p></article>
- </div>
+ <ol class="process">
+  <li><h3>Read in your language</h3><p>The consent form runs in English and your regional language, so agreement is truly informed.</p></li>
+  <li><h3>Choose what to allow</h3><p>Patients choose exactly what they allow — photo, video, or testimonial — not a blanket clause.</p></li>
+  <li><h3>Sign and auto-archive</h3><p>Every signed consent is filed instantly by patient name, MRD number, and date — no manual filing.</p></li>
+  <li><h3>Search any record</h3><p>Any record is retrieved in seconds, replacing a drawer of paper nobody can search.</p></li>
+  <li><h3>Withdraw any time</h3><p>A named Data Protection Officer can revoke and take down content within 3 working days.</p></li>
+ </ol>
 </section>
 <section>
  <h2>Not just compliant — actually adoptable.</h2>
  <p>A privacy system only works if the hospital running it can actually keep it running. This one is designed to survive contact with a small clinic’s reality.</p>
  <div class="blocks">
-  <article><h3>Near-zero cost</h3><p>Runs on tools most clinics already have — no new software licenses or dedicated infrastructure required.</p></article>
-  <article><h3>No developer</h3><p>Built so hospital staff — not engineers — can operate it day to day, from signing a patient to actioning a withdrawal.</p></article>
-  <article><h3>Staff guide</h3><p>I have also made a how-to-use guide for staff.</p></article>
+  <article><h3>Zero cost</h3><p>Only requires the hospital’s Google account. No new software licenses or dedicated infrastructure required.</p></article>
+  <article><h3>No developer</h3><p>Built so hospital staff can operate it day to day.</p></article>
+  <article><h3>Staff guide</h3><p>Accompanied with a how-to-use guide for staff.</p></article>
  </div>
 </section>
 <section>
  <h2>The rollout</h2>
- <p>Starting with Deshmukh Eye Hospital, I am now taking the system to private hospitals and clinics across Amravati, one conversation at a time.</p>
+ <p>The end goal is to cover all hospitals in the city!</p>
 </section>
 <section>
  <h2>Explainer video</h2>
  <div id="player" class="video">Video coming soon</div>
 </section>
+<section id="testimonials" hidden>
+ <h2>Testimonials</h2>
+ <div id="quotes" class="quotes"></div>
+</section>
 <section>
  <h2>Want this done for your hospital?</h2>
  <p>Contact: <a href="mailto:thesaraideshmukh@gmail.com">thesaraideshmukh@gmail.com</a></p>
+ <p class="small">Disclaimer: this system covers only one of the stipulations of the DPDP Act. Using it does not by itself make your practice DPDP compliant, and I do not accept responsibility for your practice’s compliance.</p>
 </section>
 </main>
 <footer class="wrap">© Sarai Deshmukh</footer>
-<script>
-// The hospital count and video link are edited at https://saraideshmukh7.github.io/awardspage/admin/
-function video(url) {
-  if (!url || /\/edit/i.test(url)) return;
-  const yt = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/))([\w-]{11})/);
-  const drive = url.match(/drive\.google\.com\/(?:file\/d\/|open\?id=)([\w-]+)/);
-  const canva = url.match(/canva\.com\/design\/([\w-]+\/(?:[\w-]+\/)?(?:view|watch))/);
-  const src = yt ? 'https://www.youtube-nocookie.com/embed/' + yt[1] : drive ? 'https://drive.google.com/file/d/' + drive[1] + '/preview' : canva ? 'https://www.canva.com/design/' + canva[1] + '?embed' : '';
-  if (!src) return;
-  const frame = Object.assign(document.createElement('iframe'), { src, title: 'Explainer video', className: 'video', allow: 'fullscreen; encrypted-media; picture-in-picture', allowFullscreen: true });
-  document.getElementById('player').replaceWith(frame);
-}
-fetch('https://saraideshmukh7.github.io/awardspage/content/dpdp.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
-  if (d.hospitals_live != null && d.hospitals_live !== '') document.getElementById('count').textContent = d.hospitals_live;
-  video((d.video_url || '').trim());
-}).catch(() => {});
-</script>
+<script src="../site.js?v=2"></script>
 </body>
 </html>

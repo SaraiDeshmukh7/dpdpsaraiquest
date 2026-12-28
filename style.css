@@ -54,3 +54,22 @@ footer{padding-block:20px 32px;font-size:.85rem;border-top:1px solid var(--green
 footer.wrap{max-width:792px;padding-inline:0;margin-inline:auto}
 @media(max-width:840px){footer.wrap{margin-inline:24px}}
 @media(max-width:640px){footer.wrap{margin-inline:18px}}
+.card .count{margin-bottom:0}
+.pic.white{background:#fff;padding:6px}
+.pic.grey{background:#f6f6f6;padding:6px}
+.process{list-style:none;margin:24px 0 0;padding:0;counter-reset:step}
+.process li{counter-increment:step;position:relative;padding:0 0 26px 56px}
+.process li::before{content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;border:1px solid var(--coral);color:var(--coral);background:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
+.process li:not(:last-child)::after{content:"";position:absolute;left:18px;top:40px;bottom:4px;width:1px;background:var(--green)}
+.process li:last-child{padding-bottom:0}
+.process h3{padding-top:8px}
+.process p{margin:6px 0 0}
+.quotes{display:grid;gap:24px}
+.quote{display:flex;gap:20px;align-items:flex-start;margin:0}
+.quote img{width:110px;height:110px;flex:none;object-fit:cover;border-radius:16px;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.28)}
+.quote blockquote{margin:0;color:var(--deep);white-space:pre-line;overflow-wrap:anywhere}
+.quote figcaption{color:var(--coral);font-size:14px;padding-top:6px}
+.quote>div{min-width:0}
+.small{font-size:12px;line-height:20px;margin-top:28px;opacity:.85}
+@media(max-width:640px){.quote{gap:14px}.quote img{width:72px;height:72px;border-radius:12px}.process li{padding-left:48px}}
+.count[hidden]{display:none}
